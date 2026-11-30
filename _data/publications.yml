@@ -75,6 +75,11 @@ peer_reviewed:
 
 preprints:
   - authors: "<strong>Hikaru Asano</strong>, Yotaro Kubo, So Kuroki"
+    title: "Quantifying and Bridging the Spoken–Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis"
+    year: 2026
+    arxiv: "https://arxiv.org/abs/2611.37197"
+
+  - authors: "<strong>Hikaru Asano</strong>, Yotaro Kubo, So Kuroki"
     title: "Training-Free Pronunciation Transcription via Text-Constrained Acoustic Rescoring"
     year: 2026
     arxiv: "https://arxiv.org/abs/2609.30924"
